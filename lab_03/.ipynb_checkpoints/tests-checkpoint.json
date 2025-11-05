@@ -1,0 +1,18 @@
+[
+    {
+        "id": "d937776f-444c-4863-8c6c-38df7f8441df",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "is the model good?",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "Is it better than 75%? False",
+        "type": "stdout"
+    }
+]

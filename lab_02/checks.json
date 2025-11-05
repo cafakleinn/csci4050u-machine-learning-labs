@@ -1,0 +1,82 @@
+[
+    {
+        "id": "7c22257f-9ea2-4305-b281-952dabd22527",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "Canadian exchange name",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "'GSPTSE'",
+        "type": "execute_result"
+    },
+    {
+        "id": "be0e2b86-c8dc-459b-93b5-d1d620462944",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "mask shape and value",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "((104224,), 10526)",
+        "type": "execute_result"
+    },
+    {
+        "id": "04049ff7-9633-466b-a075-ae6aeec0bd6b",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "Canada trades",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "(10526, 4)",
+        "type": "execute_result"
+    },
+    {
+        "id": "d7d04e4e-03c5-4cd8-9fe6-57cdad8eb265",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "Canada trading dates range",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "('1979-06-29', '2021-05-31')",
+        "type": "execute_result"
+    },
+    {
+        "id": "a62cc57b-6b36-4657-887e-dcb681df6e87",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "gain of long term hold",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "1221.96",
+        "type": "execute_result"
+    }
+]

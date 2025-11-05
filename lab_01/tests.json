@@ -1,0 +1,146 @@
+[
+    {
+        "id": "5819ea19-1c97-472a-a245-69825414d816",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "np is imported",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "<module 'numpy' from '/opt/conda/lib/python3.10/site-packages/numpy/__init__.py'>",
+        "type": "execute_result"
+    },
+    {
+        "id": "758c0a3e-0f53-47c4-b9e4-bb805037f5f9",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "the shape of the ndarrays",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "trades:  (104224, 4)\ndates:  (104224,)\nmarkets:  (104224,)\ninfo (14, 4)",
+        "type": "stdout"
+    },
+    {
+        "id": "f09a1959-9226-4612-b601-f2634778a1ea",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "check largest_daily_change",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "17.695983483986872",
+        "type": "execute_result"
+    },
+    {
+        "id": "ff2ab75a-833c-467e-ae05-c4deeda682e5",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "check average_daily_volatility",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "1.133445152227191",
+        "type": "execute_result"
+    },
+    {
+        "id": "25acc9ab-a7e2-4dd1-84d2-2e418a8472e7",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "number of days in the datset",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "12570",
+        "type": "execute_result"
+    },
+    {
+        "id": "22c1944a-bc00-4d38-8aaf-551601039708",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "number of markets using USD",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "2",
+        "type": "execute_result"
+    },
+    {
+        "id": "4c37f2f6-e2ea-4506-ab2e-b2dd379a2821",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "concatenation result",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "array([['HSI', '1986-12-31', 2568.0, 2568.0, 2568.0, 2568.0],\n       ['HSI', '1987-01-02', 2540.0, 2540.0, 2540.0, 2540.0],\n       ['HSI', '1987-01-05', 2552.0, 2552.0, 2552.0, 2552.0],\n       ['HSI', '1987-01-06', 2584.0, 2584.0, 2584.0, 2584.0],\n       ['HSI', '1987-01-07', 2607.0, 2607.0, 2607.0, 2607.0],\n       ['HSI', '1987-01-08', 2603.0, 2603.0, 2603.0, 2603.0],\n       ['HSI', '1987-01-09', 2562.0, 2562.0, 2562.0, 2562.0],\n       ['HSI', '1987-01-12', 2615.0, 2615.0, 2615.0, 2615.0],\n       ['HSI', '1987-01-13', 2591.0, 2591.0, 2591.0, 2591.0],\n       ['HSI', '1987-01-14', 2578.0, 2578.0, 2578.0, 2578.0]],\n      dtype=object)",
+        "type": "execute_result"
+    },
+    {
+        "id": "3000eea3-07d4-4a79-a0ac-63a1331b1631",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "compare Canadian market daily change",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "(7.416429996321949, 17.695983483986872)",
+        "type": "execute_result"
+    },
+    {
+        "id": "475f5ba8-23a5-45b1-a829-b004c90c205c",
+        "directives": {
+            "solution": null,
+            "masterOnly": null,
+            "workUnit": null,
+            "check": true,
+            "test": null,
+            "title": "compare Canadian average daily volatility",
+            "grade": 1.0,
+            "match": "exact",
+            "normalize": null
+        },
+        "text": "(0.9056194192413615, 1.133445152227191)",
+        "type": "execute_result"
+    }
+]
